@@ -1,0 +1,31 @@
+{
+    "name": "Tilemap generator",
+    "description": "",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "TilemapGen.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable4.1",
+        "tag": "v4.1.32",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/d33d588c5969b2d378dfbd071a603c3f067e2b13",
+        "target": "4.1.32",
+        "pxt": "13.1.29",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
